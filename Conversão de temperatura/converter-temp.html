@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversão de temperaturas</title>
+    <style>
+        body{
+            font: normal 15pt Arial;
+            background-color: bisque;
+        }
+        h1 {
+            font: normal 20pt Arial;
+        }
+        input#temp {
+            font: normal 15pt Arial;
+            border-radius: 10px;
+            width: 100px;
+        }
+        input#btn {
+            font: normal 10pt Arial;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Conversão</h1>
+    <div>
+        <p>Temperatura:
+            <input type="number" name="temp" id="temp">
+        </p>
+        <p>Converter para:
+            <input type="radio" name="radtemp" id="txtcel">
+            <label for="txtcel">Celsius</label>
+            <input type="radio" name="radtemp" id="txtfah" checked>
+            <label for="txtfah">Fahrenheit</label>
+        </p>
+        <p>
+            <input type="button" value="Converter" id="btn" onclick="calcular()">
+        </p>
+    </div>
+
+    <div id="res"></div>
+    <script src="conversao.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+body {
+    background-color: rgb(74, 177, 245);
+    font: normal 15pt Arial;
+}
+header {
+    color: white;
+    text-align: center;
+
+}
+
+section {
+    background-color: white;
+
+    /*Colocando a borda redonda*/
+    border-radius: 10px;
+
+    /*Ajustando a distância entro o texto e a borda*/
+    padding: 15px;
+
+    /*Largura*/
+    width: 500px;
+
+    /*Centralizando*/
+    margin: auto;
+
+    /*Inserindo somrbreamento*/
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.363);
+
+}

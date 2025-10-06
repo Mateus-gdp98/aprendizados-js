@@ -1,0 +1,9 @@
+Exercício: Calcular a Soma dos Números Pares até N
+
+Crie um programa que solicite ao usuário um número N. 
+
+Em seguida, utilize um loop for para calcular a soma de todos os números pares de 1 até N. 
+
+Exiba o resultado no console.
+
+Por exemplo, se o usuário inserir o número 6, o programa deve calcular a soma dos números pares de 1 até 6 (2 + 4 + 6) e exibir o resultado.

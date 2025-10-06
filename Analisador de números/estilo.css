@@ -1,0 +1,43 @@
+body {
+    background-color: rgb(243, 135, 135);
+    font: normal 15pt Arial;
+}
+header {
+    color: white;
+    text-align: center;
+
+}
+
+select#flista {
+    width: 200px;
+}
+
+section {
+    background-color: white;
+
+    /*Colocando a borda redonda*/
+    border-radius: 10px;
+
+    /*Ajustando a distância entro o texto e a borda*/
+    padding: 15px;
+
+    /*Largura*/
+    width: 500px;
+
+    /*Centralizando*/
+    margin: auto;
+
+    /*Inserindo somrbreamento*/
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.363);
+
+}
+
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
+
+div#f {
+    line-height: 2.5;
+}
